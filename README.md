@@ -91,7 +91,7 @@ node --test scripts/test-settings.cjs
 
 ## 支持项目
 
-如果 DynCursor 对你有帮助，欢迎通过 [Ko-fi 赞助开发](https://ko-fi.com/alvinfunborn)，支持持续维护、兼容性修复和文档改进。赞助完全自愿，项目保持免费开源；也欢迎通过 Star、反馈问题和贡献代码支持维护。详见[赞助说明页](https://alvinfunborn.github.io/DynCursor/sponsor.html)。
+如果 DynCursor 对你有帮助，欢迎通过 [Ko-fi 赞助开发](https://ko-fi.com/alvinfunborn?utm_source=github&utm_medium=readme&utm_campaign=dyncursor)，支持持续维护、兼容性修复和文档改进。赞助完全自愿，项目保持免费开源；也欢迎通过 Star、反馈问题和贡献代码支持维护。详见[赞助说明页](https://alvinfunborn.github.io/DynCursor/sponsor.html)。
 
 ## 许可证
 

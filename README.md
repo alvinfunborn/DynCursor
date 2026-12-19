@@ -1,6 +1,6 @@
 # DynCursor
 
-[项目主页](https://alvinfunborn.github.io/DynCursor/) · [作者与更多项目](https://alvinfunborn.github.io/) · [Windows 图文设置指南](https://alvinfunborn.github.io/DynCursor/guide.html) · [下载 v1.1.2](https://github.com/alvinfunborn/DynCursor/releases/latest) · [赞助说明](https://alvinfunborn.github.io/DynCursor/sponsor.html)
+[项目主页](https://alvinfunborn.github.io/DynCursor/) · [作者与更多项目](https://alvinfunborn.github.io/?utm_source=dyncursor&utm_medium=readme&utm_campaign=related) · [Windows 图文设置指南](https://alvinfunborn.github.io/DynCursor/guide.html) · [下载 v1.1.2](https://github.com/alvinfunborn/DynCursor/releases/latest) · [赞助说明](https://alvinfunborn.github.io/DynCursor/sponsor.html)
 1.1.0 提供设置窗口、托盘菜单、登录自启动和直接选择光标文件，默认附带三枚原创光标。下方保留 Windows 来源映射的原理与手动配置说明。
 
 ## Windows系统动态修改鼠标指针光标图标样式, 根据键盘布局/语言/输入法的切换而变化.
@@ -69,6 +69,11 @@
 ```
 
 `--check-config` 返回 0 表示有效，非 0 表示失败，不修改系统光标。输入法查询超时或前台窗口暂不可用时保留上一次状态。受保护窗口、第三方输入法或自行绘制指针的应用需要按实际环境验证。
+
+## 同一作者的工具
+
+- **[Screen Buoy](https://alvinfunborn.github.io/screen-buoy/?utm_source=dyncursor&utm_medium=readme&utm_campaign=related)** — 用键盘点击按钮、拖动文件。
+- **[BeaconHop](https://alvinfunborn.github.io/beaconhop/?utm_source=dyncursor&utm_medium=readme&utm_campaign=related)** — 敲下提示字母，切到目标窗口或浏览器标签页。
 
 ## 从源码构建
 

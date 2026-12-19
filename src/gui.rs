@@ -275,6 +275,14 @@ async fn perform_action(app: AppHandle, action: String) -> Result<(), String> {
                 std::fs::create_dir_all(&path).map_err(|e| e.to_string())?;
                 launch("explorer.exe", path.as_os_str())?;
             }
+            "screen-buoy" => launch(
+                "explorer.exe",
+                std::ffi::OsStr::new("https://alvinfunborn.github.io/screen-buoy/?utm_source=dyncursor&utm_medium=app&utm_campaign=related"),
+            )?,
+            "beaconhop" => launch(
+                "explorer.exe",
+                std::ffi::OsStr::new("https://alvinfunborn.github.io/beaconhop/?utm_source=dyncursor&utm_medium=app&utm_campaign=related"),
+            )?,
             "guide" => launch(
                 "explorer.exe",
                 std::ffi::OsStr::new("https://alvinfunborn.github.io/DynCursor/guide.html"),
